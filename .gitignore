@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Project specific ignores
+dataset/
+attendance/
+encodings.pickle
+haarcascade_frontalface_default.xml
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Virtual Environments
+venv/
+env/
+.env
